@@ -1,0 +1,290 @@
+[
+ {
+  "slug": "debit-test",
+  "n": 0,
+  "file": "voz/debit-test/00.wav",
+  "texte": "Internet lent ? Vous payez peut-être pour rien."
+ },
+ {
+  "slug": "debit-test",
+  "n": 1,
+  "file": "voz/debit-test/01.wav",
+  "texte": "Testez votre débit et comparez avec votre abonnement."
+ },
+ {
+  "slug": "debit-test",
+  "n": 2,
+  "file": "voz/debit-test/02.wav",
+  "texte": "Faites le test avec un câble, puis en Wi-Fi, à côté de la box."
+ },
+ {
+  "slug": "debit-test",
+  "n": 3,
+  "file": "voz/debit-test/03.wav",
+  "texte": "Câble correct mais Wi-Fi lent ? Le problème est chez vous, pas chez l'opérateur."
+ },
+ {
+  "slug": "se-desabonner",
+  "n": 0,
+  "file": "voz/se-desabonner/00.wav",
+  "texte": "Votre boîte mail déborde de publicités ?"
+ },
+ {
+  "slug": "se-desabonner",
+  "n": 1,
+  "file": "voz/se-desabonner/01.wav",
+  "texte": "Pour une newsletter que vous connaissez, cliquez sur se désabonner, en bas du mail."
+ },
+ {
+  "slug": "se-desabonner",
+  "n": 2,
+  "file": "voz/se-desabonner/02.wav",
+  "texte": "Un expéditeur inconnu ? Ne cliquez rien, marquez-le comme spam."
+ },
+ {
+  "slug": "se-desabonner",
+  "n": 3,
+  "file": "voz/se-desabonner/03.wav",
+  "texte": "Sinon, vous confirmez que votre adresse est active."
+ },
+ {
+  "slug": "pieces-jointes",
+  "n": 0,
+  "file": "voz/pieces-jointes/00.wav",
+  "texte": "Une facture en pièce jointe, que vous n'attendiez pas ?"
+ },
+ {
+  "slug": "pieces-jointes",
+  "n": 1,
+  "file": "voz/pieces-jointes/01.wav",
+  "texte": "Les fichiers zip, exe ou html sont les plus dangereux."
+ },
+ {
+  "slug": "pieces-jointes",
+  "n": 2,
+  "file": "voz/pieces-jointes/02.wav",
+  "texte": "N'ouvrez pas. Appelez l'expéditeur pour vérifier."
+ },
+ {
+  "slug": "pieces-jointes",
+  "n": 3,
+  "file": "voz/pieces-jointes/03.wav",
+  "texte": "Déjà ouvert ? Débranchez Internet et appelez-moi."
+ },
+ {
+  "slug": "cadenas-https",
+  "n": 0,
+  "file": "voz/cadenas-https/00.wav",
+  "texte": "Le cadenas dans le navigateur, gage de confiance ?"
+ },
+ {
+  "slug": "cadenas-https",
+  "n": 1,
+  "file": "voz/cadenas-https/01.wav",
+  "texte": "Le cadenas veut dire que la connexion est chiffrée. C'est tout."
+ },
+ {
+  "slug": "cadenas-https",
+  "n": 2,
+  "file": "voz/cadenas-https/02.wav",
+  "texte": "Les faux sites ont aussi un cadenas."
+ },
+ {
+  "slug": "cadenas-https",
+  "n": 3,
+  "file": "voz/cadenas-https/03.wav",
+  "texte": "Regardez l'adresse exacte, lettre par lettre."
+ },
+ {
+  "slug": "fausse-boutique",
+  "n": 0,
+  "file": "voz/fausse-boutique/00.wav",
+  "texte": "Une boutique en ligne avec des prix trop beaux ?"
+ },
+ {
+  "slug": "fausse-boutique",
+  "n": 1,
+  "file": "voz/fausse-boutique/01.wav",
+  "texte": "Avant de payer, cherchez les mentions légales."
+ },
+ {
+  "slug": "fausse-boutique",
+  "n": 2,
+  "file": "voz/fausse-boutique/02.wav",
+  "texte": "Pas d'adresse, pas de téléphone, seulement un formulaire ? Fuyez."
+ },
+ {
+  "slug": "fausse-boutique",
+  "n": 3,
+  "file": "voz/fausse-boutique/03.wav",
+  "texte": "Tapez le nom du site avec le mot arnaque dans Google."
+ },
+ {
+  "slug": "wifi-invites",
+  "n": 0,
+  "file": "voz/wifi-invites/00.wav",
+  "texte": "Vous donnez votre mot de passe Wi-Fi à tous vos invités ?"
+ },
+ {
+  "slug": "wifi-invites",
+  "n": 1,
+  "file": "voz/wifi-invites/01.wav",
+  "texte": "Avec un réseau invité, ils ont Internet, mais pas accès à vos appareils."
+ },
+ {
+  "slug": "wifi-invites",
+  "n": 2,
+  "file": "voz/wifi-invites/02.wav",
+  "texte": "La plupart des box l'ont, dans les paramètres Wi-Fi."
+ },
+ {
+  "slug": "wifi-invites",
+  "n": 3,
+  "file": "voz/wifi-invites/03.wav",
+  "texte": "C'est pratique aussi pour la télé et les objets connectés."
+ },
+ {
+  "slug": "usb-inconnue",
+  "n": 0,
+  "file": "voz/usb-inconnue/00.wav",
+  "texte": "Vous trouvez une clé USB par terre ?"
+ },
+ {
+  "slug": "usb-inconnue",
+  "n": 1,
+  "file": "voz/usb-inconnue/01.wav",
+  "texte": "Ne la branchez pas. Certaines se font passer pour un clavier."
+ },
+ {
+  "slug": "usb-inconnue",
+  "n": 2,
+  "file": "voz/usb-inconnue/02.wav",
+  "texte": "Elles tapent des commandes toutes seules, en une seconde."
+ },
+ {
+  "slug": "usb-inconnue",
+  "n": 3,
+  "file": "voz/usb-inconnue/03.wav",
+  "texte": "Au travail, donnez-la au responsable informatique."
+ },
+ {
+  "slug": "qr-code",
+  "n": 0,
+  "file": "voz/qr-code/00.wav",
+  "texte": "Un QR code collé sur un parcomètre ?"
+ },
+ {
+  "slug": "qr-code",
+  "n": 1,
+  "file": "voz/qr-code/01.wav",
+  "texte": "Des escrocs collent leur QR code par-dessus le vrai."
+ },
+ {
+  "slug": "qr-code",
+  "n": 2,
+  "file": "voz/qr-code/02.wav",
+  "texte": "Avant de payer, regardez l'adresse qui s'affiche."
+ },
+ {
+  "slug": "qr-code",
+  "n": 3,
+  "file": "voz/qr-code/03.wav",
+  "texte": "Dans le doute, payez avec l'application officielle."
+ },
+ {
+  "slug": "telephone-maj",
+  "n": 0,
+  "file": "voz/telephone-maj/00.wav",
+  "texte": "Votre natel ne reçoit plus de mises à jour ?"
+ },
+ {
+  "slug": "telephone-maj",
+  "n": 1,
+  "file": "voz/telephone-maj/01.wav",
+  "texte": "Sans mises à jour de sécurité, les failles restent ouvertes."
+ },
+ {
+  "slug": "telephone-maj",
+  "n": 2,
+  "file": "voz/telephone-maj/02.wav",
+  "texte": "Regardez dans les paramètres, système, mise à jour logicielle."
+ },
+ {
+  "slug": "telephone-maj",
+  "n": 3,
+  "file": "voz/telephone-maj/03.wav",
+  "texte": "Plus rien depuis un an ? Évitez l'e-banking dessus."
+ },
+ {
+  "slug": "fiche-google",
+  "n": 0,
+  "file": "voz/fiche-google/00.wav",
+  "texte": "Vos clients vous cherchent sur Google."
+ },
+ {
+  "slug": "fiche-google",
+  "n": 1,
+  "file": "voz/fiche-google/01.wav",
+  "texte": "La fiche Google est gratuite. Horaires, photos, avis, itinéraire."
+ },
+ {
+  "slug": "fiche-google",
+  "n": 2,
+  "file": "voz/fiche-google/02.wav",
+  "texte": "C'est souvent le premier contact, avant même votre site."
+ },
+ {
+  "slug": "fiche-google",
+  "n": 3,
+  "file": "voz/fiche-google/03.wav",
+  "texte": "Je la crée ou je la remets à jour pour vous."
+ },
+ {
+  "slug": "imprimante",
+  "n": 0,
+  "file": "voz/imprimante/00.wav",
+  "texte": "Votre imprimante est hors ligne ?"
+ },
+ {
+  "slug": "imprimante",
+  "n": 1,
+  "file": "voz/imprimante/01.wav",
+  "texte": "Éteignez l'imprimante et la box, puis rallumez-les."
+ },
+ {
+  "slug": "imprimante",
+  "n": 2,
+  "file": "voz/imprimante/02.wav",
+  "texte": "Vérifiez qu'elle est sur le même Wi-Fi que le PC."
+ },
+ {
+  "slug": "imprimante",
+  "n": 3,
+  "file": "voz/imprimante/03.wav",
+  "texte": "Toujours rien ? Je regarde à distance."
+ },
+ {
+  "slug": "mail-pro",
+  "n": 0,
+  "file": "voz/mail-pro/00.wav",
+  "texte": "Une adresse gmail pour votre entreprise ?"
+ },
+ {
+  "slug": "mail-pro",
+  "n": 1,
+  "file": "voz/mail-pro/01.wav",
+  "texte": "Une adresse avec votre propre nom de domaine inspire plus confiance."
+ },
+ {
+  "slug": "mail-pro",
+  "n": 2,
+  "file": "voz/mail-pro/02.wav",
+  "texte": "C'est plus sérieux, et vos mails finissent moins en spam."
+ },
+ {
+  "slug": "mail-pro",
+  "n": 3,
+  "file": "voz/mail-pro/03.wav",
+  "texte": "Vous avez déjà un site ? L'adresse mail est souvent incluse chez l'hébergeur."
+ }
+]
