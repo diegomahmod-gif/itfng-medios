@@ -1,0 +1,482 @@
+[
+ {
+  "slug": "resizable-bar",
+  "n": 0,
+  "file": "voz/resizable-bar/00.wav",
+  "texte": "Votre carte graphique est peut-être bridée par un simple réglage du BIOS."
+ },
+ {
+  "slug": "resizable-bar",
+  "n": 1,
+  "file": "voz/resizable-bar/01.wav",
+  "texte": "Le Resizable BAR laisse le processeur accéder à toute la mémoire de la carte graphique."
+ },
+ {
+  "slug": "resizable-bar",
+  "n": 2,
+  "file": "voz/resizable-bar/02.wav",
+  "texte": "Dans le BIOS, activez Above 4G Decoding, puis Re-Size BAR."
+ },
+ {
+  "slug": "resizable-bar",
+  "n": 3,
+  "file": "voz/resizable-bar/03.wav",
+  "texte": "Windows doit être installé en mode UEFI. Un doute ? Je vérifie à distance."
+ },
+ {
+  "slug": "pilote-gpu",
+  "n": 0,
+  "file": "voz/pilote-gpu/00.wav",
+  "texte": "Vos jeux saccadent ? Votre pilote graphique date peut-être de l'achat du PC."
+ },
+ {
+  "slug": "pilote-gpu",
+  "n": 1,
+  "file": "voz/pilote-gpu/01.wav",
+  "texte": "Windows Update installe souvent un pilote ancien."
+ },
+ {
+  "slug": "pilote-gpu",
+  "n": 2,
+  "file": "voz/pilote-gpu/02.wav",
+  "texte": "Prenez-le directement chez le fabricant, avec NVIDIA App ou AMD Adrenalin."
+ },
+ {
+  "slug": "pilote-gpu",
+  "n": 3,
+  "file": "voz/pilote-gpu/03.wav",
+  "texte": "Les gros jeux reçoivent un pilote optimisé à leur sortie."
+ },
+ {
+  "slug": "temperatures",
+  "n": 0,
+  "file": "voz/temperatures/00.wav",
+  "texte": "Votre PC chauffe trop en jeu ? Il perd des FPS sans vous le dire."
+ },
+ {
+  "slug": "temperatures",
+  "n": 1,
+  "file": "voz/temperatures/01.wav",
+  "texte": "Trop chaud, le processeur ralentit pour se protéger."
+ },
+ {
+  "slug": "temperatures",
+  "n": 2,
+  "file": "voz/temperatures/02.wav",
+  "texte": "Mesurez les températures avec HWiNFO, gratuit, pendant dix minutes de jeu."
+ },
+ {
+  "slug": "temperatures",
+  "n": 3,
+  "file": "voz/temperatures/03.wav",
+  "texte": "Poussière, pâte thermique sèche, ventilateurs mal orientés. Je règle ça."
+ },
+ {
+  "slug": "flux-air",
+  "n": 0,
+  "file": "voz/flux-air/00.wav",
+  "texte": "Vos ventilateurs soufflent peut-être dans le mauvais sens."
+ },
+ {
+  "slug": "flux-air",
+  "n": 1,
+  "file": "voz/flux-air/01.wav",
+  "texte": "L'avant aspire l'air frais, l'arrière et le haut soufflent l'air chaud."
+ },
+ {
+  "slug": "flux-air",
+  "n": 2,
+  "file": "voz/flux-air/02.wav",
+  "texte": "Le côté avec les bras et l'étiquette, c'est par là que l'air sort."
+ },
+ {
+  "slug": "flux-air",
+  "n": 3,
+  "file": "voz/flux-air/03.wav",
+  "texte": "Sinon, l'air chaud tourne en rond et tout chauffe."
+ },
+ {
+  "slug": "ssd-jeux",
+  "n": 0,
+  "file": "voz/ssd-jeux/00.wav",
+  "texte": "Vos jeux mettent une éternité à charger ?"
+ },
+ {
+  "slug": "ssd-jeux",
+  "n": 1,
+  "file": "voz/ssd-jeux/01.wav",
+  "texte": "Installez-les sur le SSD, pas sur un disque dur."
+ },
+ {
+  "slug": "ssd-jeux",
+  "n": 2,
+  "file": "voz/ssd-jeux/02.wav",
+  "texte": "Dans Steam, Paramètres, Stockage, vous déplacez un jeu sans le retélécharger."
+ },
+ {
+  "slug": "ssd-jeux",
+  "n": 3,
+  "file": "voz/ssd-jeux/03.wav",
+  "texte": "Les jeux récents sont pensés pour un SSD."
+ },
+ {
+  "slug": "vram",
+  "n": 0,
+  "file": "voz/vram/00.wav",
+  "texte": "Des saccades, même avec une bonne carte graphique ?"
+ },
+ {
+  "slug": "vram",
+  "n": 1,
+  "file": "voz/vram/01.wav",
+  "texte": "Souvent, les textures sont trop hautes et la mémoire vidéo est pleine."
+ },
+ {
+  "slug": "vram",
+  "n": 2,
+  "file": "voz/vram/02.wav",
+  "texte": "Baissez les textures d'un cran, le reste peut rester en Ultra."
+ },
+ {
+  "slug": "vram",
+  "n": 3,
+  "file": "voz/vram/03.wav",
+  "texte": "Beaucoup de jeux affichent la mémoire vidéo utilisée dans les options."
+ },
+ {
+  "slug": "gsync",
+  "n": 0,
+  "file": "voz/gsync/00.wav",
+  "texte": "Une image déchirée en jeu ?"
+ },
+ {
+  "slug": "gsync",
+  "n": 1,
+  "file": "voz/gsync/01.wav",
+  "texte": "Avec G-Sync ou FreeSync, l'écran s'aligne sur la carte graphique."
+ },
+ {
+  "slug": "gsync",
+  "n": 2,
+  "file": "voz/gsync/02.wav",
+  "texte": "Activez-le dans le menu de l'écran, puis dans le pilote graphique."
+ },
+ {
+  "slug": "gsync",
+  "n": 3,
+  "file": "voz/gsync/03.wav",
+  "texte": "C'est fluide, sans déchirure, et sans le retard du V-Sync."
+ },
+ {
+  "slug": "dlss-fsr",
+  "n": 0,
+  "file": "voz/dlss-fsr/00.wav",
+  "texte": "Des FPS en plus, sans rien acheter."
+ },
+ {
+  "slug": "dlss-fsr",
+  "n": 1,
+  "file": "voz/dlss-fsr/01.wav",
+  "texte": "Le jeu calcule moins de pixels, et l'IA complète l'image."
+ },
+ {
+  "slug": "dlss-fsr",
+  "n": 2,
+  "file": "voz/dlss-fsr/02.wav",
+  "texte": "Dans les options graphiques, mettez-le en mode Qualité."
+ },
+ {
+  "slug": "dlss-fsr",
+  "n": 3,
+  "file": "voz/dlss-fsr/03.wav",
+  "texte": "C'est beaucoup plus fluide, pour une image presque identique."
+ },
+ {
+  "slug": "fps-limite",
+  "n": 0,
+  "file": "voz/fps-limite/00.wav",
+  "texte": "Votre PC tourne à fond, même dans les menus ?"
+ },
+ {
+  "slug": "fps-limite",
+  "n": 1,
+  "file": "voz/fps-limite/01.wav",
+  "texte": "Limiter les FPS, c'est moins de chaleur et moins de bruit."
+ },
+ {
+  "slug": "fps-limite",
+  "n": 2,
+  "file": "voz/fps-limite/02.wav",
+  "texte": "Limitez à la fréquence de votre écran, par exemple cent quarante-quatre."
+ },
+ {
+  "slug": "fps-limite",
+  "n": 3,
+  "file": "voz/fps-limite/03.wav",
+  "texte": "L'option se trouve dans le jeu ou dans le pilote graphique."
+ },
+ {
+  "slug": "dual-channel",
+  "n": 0,
+  "file": "voz/dual-channel/00.wav",
+  "texte": "Deux barrettes de RAM, mais mal placées ?"
+ },
+ {
+  "slug": "dual-channel",
+  "n": 1,
+  "file": "voz/dual-channel/01.wav",
+  "texte": "Bien placées, elles travaillent en double canal."
+ },
+ {
+  "slug": "dual-channel",
+  "n": 2,
+  "file": "voz/dual-channel/02.wav",
+  "texte": "Avec deux barrettes, c'est en général le deuxième et le quatrième emplacement."
+ },
+ {
+  "slug": "dual-channel",
+  "n": 3,
+  "file": "voz/dual-channel/03.wav",
+  "texte": "Vérifiez dans le manuel de la carte mère, c'est souvent noté A2 et B2."
+ },
+ {
+  "slug": "alim-qualite",
+  "n": 0,
+  "file": "voz/alim-qualite/00.wav",
+  "texte": "L'alimentation, c'est la pièce qu'on néglige."
+ },
+ {
+  "slug": "alim-qualite",
+  "n": 1,
+  "file": "voz/alim-qualite/01.wav",
+  "texte": "Une mauvaise alimentation peut emporter tout le reste."
+ },
+ {
+  "slug": "alim-qualite",
+  "n": 2,
+  "file": "voz/alim-qualite/02.wav",
+  "texte": "Prenez une marque reconnue, certifiée 80 Plus, avec de la marge."
+ },
+ {
+  "slug": "alim-qualite",
+  "n": 3,
+  "file": "voz/alim-qualite/03.wav",
+  "texte": "Un PC qui s'éteint en jeu ? Je teste l'alimentation."
+ },
+ {
+  "slug": "bios-maj",
+  "n": 0,
+  "file": "voz/bios-maj/00.wav",
+  "texte": "Mettre à jour le BIOS, bonne idée ?"
+ },
+ {
+  "slug": "bios-maj",
+  "n": 1,
+  "file": "voz/bios-maj/01.wav",
+  "texte": "C'est utile pour un nouveau processeur, ou pour corriger un bug."
+ },
+ {
+  "slug": "bios-maj",
+  "n": 2,
+  "file": "voz/bios-maj/02.wav",
+  "texte": "Pendant la mise à jour, ne coupez jamais le courant."
+ },
+ {
+  "slug": "bios-maj",
+  "n": 3,
+  "file": "voz/bios-maj/03.wav",
+  "texte": "Pas sûr de vous ? Je le fais avec vous."
+ },
+ {
+  "slug": "ethernet",
+  "n": 0,
+  "file": "voz/ethernet/00.wav",
+  "texte": "Du lag en ligne, avec une bonne connexion ?"
+ },
+ {
+  "slug": "ethernet",
+  "n": 1,
+  "file": "voz/ethernet/01.wav",
+  "texte": "Le câble donne un ping stable."
+ },
+ {
+  "slug": "ethernet",
+  "n": 2,
+  "file": "voz/ethernet/02.wav",
+  "texte": "Un câble Ethernet vers la box, ou un adaptateur CPL si c'est loin."
+ },
+ {
+  "slug": "ethernet",
+  "n": 3,
+  "file": "voz/ethernet/03.wav",
+  "texte": "Testez votre ping avant et après."
+ },
+ {
+  "slug": "win-alt-g",
+  "n": 0,
+  "file": "voz/win-alt-g/00.wav",
+  "texte": "Vous avez raté le moment ? Windows l'a peut-être gardé."
+ },
+ {
+  "slug": "win-alt-g",
+  "n": 1,
+  "file": "voz/win-alt-g/01.wav",
+  "texte": "Touche Windows, Alt et G enregistrent les trente dernières secondes."
+ },
+ {
+  "slug": "win-alt-g",
+  "n": 2,
+  "file": "voz/win-alt-g/02.wav",
+  "texte": "Activez d'abord l'enregistrement en arrière-plan dans la Game Bar."
+ },
+ {
+  "slug": "win-alt-g",
+  "n": 3,
+  "file": "voz/win-alt-g/03.wav",
+  "texte": "Les vidéos vont dans Vidéos, Captures."
+ },
+ {
+  "slug": "win-g",
+  "n": 0,
+  "file": "voz/win-g/00.wav",
+  "texte": "Vos FPS en direct, sans rien installer."
+ },
+ {
+  "slug": "win-g",
+  "n": 1,
+  "file": "voz/win-g/01.wav",
+  "texte": "Touche Windows et G ouvrent la Game Bar."
+ },
+ {
+  "slug": "win-g",
+  "n": 2,
+  "file": "voz/win-g/02.wav",
+  "texte": "FPS, processeur, carte graphique et mémoire, en temps réel."
+ },
+ {
+  "slug": "win-g",
+  "n": 3,
+  "file": "voz/win-g/03.wav",
+  "texte": "Épinglez-le, il reste par-dessus le jeu."
+ },
+ {
+  "slug": "secure-boot",
+  "n": 0,
+  "file": "voz/secure-boot/00.wav",
+  "texte": "Votre jeu refuse de démarrer à cause du Secure Boot ?"
+ },
+ {
+  "slug": "secure-boot",
+  "n": 1,
+  "file": "voz/secure-boot/01.wav",
+  "texte": "Certains anti-triche exigent le Secure Boot ou le TPM 2.0."
+ },
+ {
+  "slug": "secure-boot",
+  "n": 2,
+  "file": "voz/secure-boot/02.wav",
+  "texte": "Touche Windows, tapez msinfo32, et regardez l'état du démarrage sécurisé."
+ },
+ {
+  "slug": "secure-boot",
+  "n": 3,
+  "file": "voz/secure-boot/03.wav",
+  "texte": "Désactivé ? Ça s'active dans le BIOS, mais pas n'importe comment. Je vous aide."
+ },
+ {
+  "slug": "pc-bruit",
+  "n": 0,
+  "file": "voz/pc-bruit/00.wav",
+  "texte": "Votre PC fait un bruit d'avion ?"
+ },
+ {
+  "slug": "pc-bruit",
+  "n": 1,
+  "file": "voz/pc-bruit/01.wav",
+  "texte": "La vitesse des ventilateurs se règle dans le BIOS."
+ },
+ {
+  "slug": "pc-bruit",
+  "n": 2,
+  "file": "voz/pc-bruit/02.wav",
+  "texte": "Calmes au repos, rapides seulement en jeu."
+ },
+ {
+  "slug": "pc-bruit",
+  "n": 3,
+  "file": "voz/pc-bruit/03.wav",
+  "texte": "Et si c'est la poussière, un nettoyage suffit souvent."
+ },
+ {
+  "slug": "ram-quantite",
+  "n": 0,
+  "file": "voz/ram-quantite/00.wav",
+  "texte": "Seize ou trente-deux gigas de RAM pour jouer ?"
+ },
+ {
+  "slug": "ram-quantite",
+  "n": 1,
+  "file": "voz/ram-quantite/01.wav",
+  "texte": "Seize gigas minimum, trente-deux pour être tranquille."
+ },
+ {
+  "slug": "ram-quantite",
+  "n": 2,
+  "file": "voz/ram-quantite/02.wav",
+  "texte": "Avec le jeu, Discord et le navigateur ouverts, seize gigas se remplissent vite."
+ },
+ {
+  "slug": "ram-quantite",
+  "n": 3,
+  "file": "voz/ram-quantite/03.wav",
+  "texte": "Regardez dans le gestionnaire des tâches, Performance, Mémoire."
+ },
+ {
+  "slug": "goulot",
+  "n": 0,
+  "file": "voz/goulot/00.wav",
+  "texte": "Changer la carte graphique, ou le processeur ?"
+ },
+ {
+  "slug": "goulot",
+  "n": 1,
+  "file": "voz/goulot/01.wav",
+  "texte": "Si la carte graphique est à fond, c'est elle qui limite."
+ },
+ {
+  "slug": "goulot",
+  "n": 2,
+  "file": "voz/goulot/02.wav",
+  "texte": "Carte graphique basse et processeur à fond ? C'est le processeur."
+ },
+ {
+  "slug": "goulot",
+  "n": 3,
+  "file": "voz/goulot/03.wav",
+  "texte": "Avec touche Windows et G, vous voyez les deux en direct."
+ },
+ {
+  "slug": "portable-batterie",
+  "n": 0,
+  "file": "voz/portable-batterie/00.wav",
+  "texte": "PC portable gamer, vous jouez sur batterie ?"
+ },
+ {
+  "slug": "portable-batterie",
+  "n": 1,
+  "file": "voz/portable-batterie/01.wav",
+  "texte": "Sur batterie, la carte graphique perd une grosse partie de sa puissance."
+ },
+ {
+  "slug": "portable-batterie",
+  "n": 2,
+  "file": "voz/portable-batterie/02.wav",
+  "texte": "Jouez branché sur secteur, avec le chargeur d'origine."
+ },
+ {
+  "slug": "portable-batterie",
+  "n": 3,
+  "file": "voz/portable-batterie/03.wav",
+  "texte": "Et surélevez l'arrière, il respire mieux."
+ }
+]
