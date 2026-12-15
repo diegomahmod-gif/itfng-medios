@@ -1,0 +1,47 @@
+{
+ "bpm": 102,
+ "music_seed": 302,
+ "voice": "voz/pieces-jointes",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Une *facture* en pièce jointe que vous n'attendiez pas ?",
+   "sub": "",
+   "say": "Une facture en pièce jointe, que vous n'attendiez pas ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Pièces jointes piégées",
+   "caption": "Fichiers *.zip*, *.exe* ou *.html*, danger",
+   "say": "Les fichiers zip, exe ou html sont les plus dangereux."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "N'ouvrez pas.",
+    "*Appelez* l'expéditeur pour vérifier."
+   ],
+   "size": 70,
+   "say": "N'ouvrez pas. Appelez l'expéditeur pour vérifier."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Déjà ouvert ?",
+    "Débranchez Internet et *appelez-moi*."
+   ],
+   "size": 70,
+   "say": "Déjà ouvert ? Débranchez Internet et appelez-moi."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

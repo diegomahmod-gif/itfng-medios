@@ -1,0 +1,51 @@
+{
+ "bpm": 109,
+ "music_seed": 213,
+ "voice": "voz/win-alt-g",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Vous avez raté *le moment* ?",
+   "sub": "Windows l'a peut-être gardé.",
+   "say": "Vous avez raté le moment ? Windows l'a peut-être gardé."
+  },
+  {
+   "type": "keys",
+   "dur": 3.2,
+   "title": "Enregistrer ce qui vient de se passer",
+   "keys": [
+    "WIN",
+    "Alt",
+    "G"
+   ],
+   "caption": "Les *30 dernières secondes*",
+   "say": "Touche Windows, Alt et G enregistrent les trente dernières secondes."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Activez d'abord l'enregistrement",
+    "en arrière-plan dans la *Game Bar*."
+   ],
+   "size": 70,
+   "say": "Activez d'abord l'enregistrement en arrière-plan dans la Game Bar."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Les vidéos vont dans",
+    "*Vidéos*, *Captures*."
+   ],
+   "size": 70,
+   "say": "Les vidéos vont dans Vidéos, Captures."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

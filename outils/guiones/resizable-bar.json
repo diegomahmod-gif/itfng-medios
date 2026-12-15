@@ -1,0 +1,47 @@
+{
+ "bpm": 104,
+ "music_seed": 200,
+ "voice": "voz/resizable-bar",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Votre carte graphique est *bridée* par un réglage",
+   "sub": "Ça s'appelle Resizable BAR.",
+   "say": "Votre carte graphique est peut-être bridée par un simple réglage du BIOS."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gpu",
+   "title": "Resizable BAR",
+   "caption": "Des FPS en plus *selon les jeux*",
+   "say": "Le Resizable BAR laisse le processeur accéder à toute la mémoire de la carte graphique."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Dans le BIOS, activez",
+    "*Above 4G Decoding* et *Re-Size BAR*."
+   ],
+   "size": 70,
+   "say": "Dans le BIOS, activez Above 4G Decoding, puis Re-Size BAR."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Windows doit être en mode *UEFI*.",
+    "Un doute ? Je vérifie *à distance*."
+   ],
+   "size": 70,
+   "say": "Windows doit être installé en mode UEFI. Un doute ? Je vérifie à distance."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "bpm": 106,
+ "music_seed": 306,
+ "voice": "voz/usb-inconnue",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Vous trouvez une *clé USB* par terre ?",
+   "sub": "",
+   "say": "Vous trouvez une clé USB par terre ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "ssd",
+   "title": "Ne la branchez pas",
+   "caption": "Certaines se font passer pour un *clavier*",
+   "say": "Ne la branchez pas. Certaines se font passer pour un clavier."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Elles tapent des commandes",
+    "*toutes seules* en une seconde."
+   ],
+   "size": 70,
+   "say": "Elles tapent des commandes toutes seules, en une seconde."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Au travail, donnez-la",
+    "au *responsable informatique*."
+   ],
+   "size": 70,
+   "say": "Au travail, donnez-la au responsable informatique."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

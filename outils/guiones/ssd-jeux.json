@@ -1,0 +1,47 @@
+{
+ "bpm": 108,
+ "music_seed": 204,
+ "voice": "voz/ssd-jeux",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Vos jeux sont *lents* à charger ?",
+   "sub": "",
+   "say": "Vos jeux sont lents à charger ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "ssd",
+   "title": "SSD NVMe",
+   "caption": "Installez vos jeux *ici*, pas sur un disque dur",
+   "say": "Installez-les sur le SSD, pas sur un disque dur."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Dans Steam, *Paramètres*, *Stockage*,",
+    "vous *déplacez* un jeu sans le retélécharger."
+   ],
+   "size": 70,
+   "say": "Dans Steam, Paramètres, Stockage, vous déplacez un jeu sans le retélécharger."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Les jeux récents sont pensés",
+    "pour un *SSD*."
+   ],
+   "size": 70,
+   "say": "Les jeux récents sont pensés pour un SSD."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

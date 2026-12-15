@@ -1,0 +1,47 @@
+{
+ "bpm": 100,
+ "music_seed": 300,
+ "voice": "voz/debit-test",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "INTERNET",
+   "title": "Internet *lent* ? Payez-vous pour rien ?",
+   "sub": "",
+   "say": "Internet lent ? Vous payez peut-être pour rien."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gauge",
+   "title": "Testez votre débit",
+   "caption": "Comparez avec votre *abonnement*",
+   "say": "Testez votre débit et comparez avec votre abonnement."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Faites le test *avec un câble*,",
+    "puis en Wi-Fi, à côté de la box."
+   ],
+   "size": 70,
+   "say": "Faites le test avec un câble, puis en Wi-Fi, à côté de la box."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Câble OK mais Wi-Fi lent ?",
+    "Le problème est *chez vous*, pas chez l'opérateur."
+   ],
+   "size": 70,
+   "say": "Câble correct mais Wi-Fi lent ? Le problème est chez vous, pas chez l'opérateur."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

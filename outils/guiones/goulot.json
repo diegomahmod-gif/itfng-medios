@@ -1,0 +1,47 @@
+{
+ "bpm": 106,
+ "music_seed": 218,
+ "voice": "voz/goulot",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Changer la carte graphique ou le *processeur* ?",
+   "sub": "",
+   "say": "Changer la carte graphique, ou le processeur ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gauge",
+   "title": "Regardez l'utilisation en jeu",
+   "caption": "GPU à *95-100 %*, c'est lui qui limite",
+   "say": "Si la carte graphique est à fond, c'est elle qui limite."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "GPU bas et processeur à fond ?",
+    "C'est le *processeur*."
+   ],
+   "size": 70,
+   "say": "Carte graphique basse et processeur à fond ? C'est le processeur."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Avec *Win + G*,",
+    "vous voyez les deux en direct."
+   ],
+   "size": 70,
+   "say": "Avec touche Windows et G, vous voyez les deux en direct."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

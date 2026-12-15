@@ -1,0 +1,47 @@
+{
+ "bpm": 102,
+ "music_seed": 311,
+ "voice": "voz/mail-pro",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "ENTREPRISES",
+   "title": "Une adresse *@gmail* pour votre entreprise ?",
+   "sub": "",
+   "say": "Une adresse gmail pour votre entreprise ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Adresse avec votre nom de domaine",
+   "caption": "*info@votre-entreprise.ch*",
+   "say": "Une adresse avec votre propre nom de domaine inspire plus confiance."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Plus *sérieux*,",
+    "et vos mails finissent moins en spam."
+   ],
+   "size": 70,
+   "say": "C'est plus sérieux, et vos mails finissent moins en spam."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Vous avez un site ?",
+    "L'adresse est souvent *incluse*."
+   ],
+   "size": 70,
+   "say": "Vous avez déjà un site ? L'adresse mail est souvent incluse chez l'hébergeur."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

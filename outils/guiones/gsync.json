@@ -1,0 +1,47 @@
+{
+ "bpm": 110,
+ "music_seed": 206,
+ "voice": "voz/gsync",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Image *déchirée* en jeu ?",
+   "sub": "",
+   "say": "Une image déchirée en jeu ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "G-Sync et FreeSync",
+   "caption": "L'écran s'*aligne* sur la carte graphique",
+   "say": "Avec G-Sync ou FreeSync, l'écran s'aligne sur la carte graphique."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Activez-le dans le *menu de l'écran*,",
+    "puis dans le *pilote graphique*."
+   ],
+   "size": 70,
+   "say": "Activez-le dans le menu de l'écran, puis dans le pilote graphique."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Fluide, sans déchirure,",
+    "sans le *retard* du V-Sync."
+   ],
+   "size": 70,
+   "say": "C'est fluide, sans déchirure, et sans le retard du V-Sync."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

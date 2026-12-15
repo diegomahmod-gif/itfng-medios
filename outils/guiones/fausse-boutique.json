@@ -1,0 +1,47 @@
+{
+ "bpm": 104,
+ "music_seed": 304,
+ "voice": "voz/fausse-boutique",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Une boutique en ligne avec des prix *trop beaux* ?",
+   "sub": "",
+   "say": "Une boutique en ligne avec des prix trop beaux ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Avant de payer",
+   "caption": "Cherchez les *mentions légales*",
+   "say": "Avant de payer, cherchez les mentions légales."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Pas d'adresse, pas de téléphone,",
+    "seulement un formulaire ? *Fuyez.*"
+   ],
+   "size": 70,
+   "say": "Pas d'adresse, pas de téléphone, seulement un formulaire ? Fuyez."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Tapez le nom du site",
+    "avec le mot *arnaque* dans Google."
+   ],
+   "size": 70,
+   "say": "Tapez le nom du site avec le mot arnaque dans Google."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

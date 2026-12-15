@@ -1,0 +1,47 @@
+{
+ "bpm": 105,
+ "music_seed": 201,
+ "voice": "voz/pilote-gpu",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Vos jeux saccadent ? Votre *pilote graphique* est peut-être ancien",
+   "sub": "",
+   "say": "Vos jeux saccadent ? Votre pilote graphique date peut-être de l'achat du PC."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gpu",
+   "title": "Windows Update ne suffit pas",
+   "caption": "Il installe souvent un pilote *ancien*",
+   "say": "Windows Update installe souvent un pilote ancien."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Prenez-le chez le fabricant,",
+    "*NVIDIA App* ou *AMD Adrenalin*."
+   ],
+   "size": 70,
+   "say": "Prenez-le directement chez le fabricant, avec NVIDIA App ou AMD Adrenalin."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Les gros jeux reçoivent",
+    "un pilote *optimisé* à leur sortie."
+   ],
+   "size": 70,
+   "say": "Les gros jeux reçoivent un pilote optimisé à leur sortie."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

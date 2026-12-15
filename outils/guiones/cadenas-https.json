@@ -1,0 +1,47 @@
+{
+ "bpm": 103,
+ "music_seed": 303,
+ "voice": "voz/cadenas-https",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Le *cadenas* dans le navigateur, gage de confiance ?",
+   "sub": "",
+   "say": "Le cadenas dans le navigateur, gage de confiance ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Le cadenas veut dire",
+   "caption": "La connexion est *chiffrée*, c'est tout",
+   "say": "Le cadenas veut dire que la connexion est chiffrée. C'est tout."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Les faux sites ont *aussi*",
+    "un cadenas."
+   ],
+   "size": 70,
+   "say": "Les faux sites ont aussi un cadenas."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Regardez *l'adresse exacte*,",
+    "lettre par lettre."
+   ],
+   "size": 70,
+   "say": "Regardez l'adresse exacte, lettre par lettre."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

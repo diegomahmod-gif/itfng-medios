@@ -1,0 +1,47 @@
+{
+ "bpm": 104,
+ "music_seed": 216,
+ "voice": "voz/pc-bruit",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Votre PC fait un bruit d'*avion* ?",
+   "sub": "",
+   "say": "Votre PC fait un bruit d'avion ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "fan",
+   "title": "Courbe des ventilateurs",
+   "caption": "Réglable dans le *BIOS*",
+   "say": "La vitesse des ventilateurs se règle dans le BIOS."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Calmes au repos,",
+    "rapides seulement *en jeu*."
+   ],
+   "size": 70,
+   "say": "Calmes au repos, rapides seulement en jeu."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Et si c'est la *poussière*,",
+    "un nettoyage suffit souvent."
+   ],
+   "size": 70,
+   "say": "Et si c'est la poussière, un nettoyage suffit souvent."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

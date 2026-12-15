@@ -1,0 +1,47 @@
+{
+ "bpm": 105,
+ "music_seed": 209,
+ "voice": "voz/dual-channel",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Deux barrettes de RAM, mais *mal placées* ?",
+   "sub": "",
+   "say": "Deux barrettes de RAM, mais mal placées ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "ram",
+   "title": "Dual channel",
+   "caption": "Bien placées, *deux fois* plus de bande passante",
+   "say": "Bien placées, elles travaillent en double canal."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Avec deux barrettes, en général",
+    "*2e* et *4e* emplacement."
+   ],
+   "size": 70,
+   "say": "Avec deux barrettes, c'est en général le deuxième et le quatrième emplacement."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Vérifiez dans le *manuel*,",
+    "c'est souvent noté *A2* et *B2*."
+   ],
+   "size": 70,
+   "say": "Vérifiez dans le manuel de la carte mère, c'est souvent noté A2 et B2."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

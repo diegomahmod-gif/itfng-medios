@@ -1,0 +1,47 @@
+{
+ "bpm": 108,
+ "music_seed": 308,
+ "voice": "voz/telephone-maj",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Votre natel ne reçoit *plus de mises à jour* ?",
+   "sub": "",
+   "say": "Votre natel ne reçoit plus de mises à jour ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gauge",
+   "title": "Mises à jour de sécurité",
+   "caption": "Sans elles, les failles restent *ouvertes*",
+   "say": "Sans mises à jour de sécurité, les failles restent ouvertes."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Paramètres, *Système*,",
+    "*Mise à jour logicielle*."
+   ],
+   "size": 70,
+   "say": "Regardez dans les paramètres, système, mise à jour logicielle."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Plus rien depuis un an ?",
+    "Pas d'e-banking *dessus*."
+   ],
+   "size": 70,
+   "say": "Plus rien depuis un an ? Évitez l'e-banking dessus."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

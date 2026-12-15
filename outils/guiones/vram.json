@@ -1,0 +1,47 @@
+{
+ "bpm": 109,
+ "music_seed": 205,
+ "voice": "voz/vram",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Des saccades même avec une *bonne carte* ?",
+   "sub": "",
+   "say": "Des saccades, même avec une bonne carte graphique ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gpu",
+   "title": "La mémoire vidéo (VRAM)",
+   "caption": "Textures trop hautes, VRAM *pleine*",
+   "say": "Souvent, les textures sont trop hautes et la mémoire vidéo est pleine."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Baissez les *textures* d'un cran,",
+    "le reste peut rester en Ultra."
+   ],
+   "size": 70,
+   "say": "Baissez les textures d'un cran, le reste peut rester en Ultra."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Beaucoup de jeux affichent",
+    "la VRAM utilisée dans les *options*."
+   ],
+   "size": 70,
+   "say": "Beaucoup de jeux affichent la mémoire vidéo utilisée dans les options."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

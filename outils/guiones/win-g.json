@@ -1,0 +1,50 @@
+{
+ "bpm": 110,
+ "music_seed": 214,
+ "voice": "voz/win-g",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Vos FPS en direct, *sans rien installer*",
+   "sub": "",
+   "say": "Vos FPS en direct, sans rien installer."
+  },
+  {
+   "type": "keys",
+   "dur": 3.2,
+   "title": "Ouvrez la Game Bar",
+   "keys": [
+    "WIN",
+    "G"
+   ],
+   "caption": "Le widget *Performances*",
+   "say": "Touche Windows et G ouvrent la Game Bar."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "FPS, processeur, carte graphique,",
+    "mémoire, *en temps réel*."
+   ],
+   "size": 70,
+   "say": "FPS, processeur, carte graphique et mémoire, en temps réel."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Épinglez-le, il reste",
+    "*par-dessus* le jeu."
+   ],
+   "size": 70,
+   "say": "Épinglez-le, il reste par-dessus le jeu."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

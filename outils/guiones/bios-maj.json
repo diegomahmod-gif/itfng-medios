@@ -1,0 +1,47 @@
+{
+ "bpm": 107,
+ "music_seed": 211,
+ "voice": "voz/bios-maj",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Mettre à jour le BIOS, *bonne idée* ?",
+   "sub": "",
+   "say": "Mettre à jour le BIOS, bonne idée ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "tower",
+   "title": "Mise à jour du BIOS",
+   "caption": "Utile pour un *nouveau processeur* ou un bug",
+   "say": "C'est utile pour un nouveau processeur, ou pour corriger un bug."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Pendant la mise à jour,",
+    "*jamais* couper le courant."
+   ],
+   "size": 70,
+   "say": "Pendant la mise à jour, ne coupez jamais le courant."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Pas sûr de vous ?",
+    "Je le fais *avec vous*."
+   ],
+   "size": 70,
+   "say": "Pas sûr de vous ? Je le fais avec vous."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "bpm": 111,
+ "music_seed": 215,
+ "voice": "voz/secure-boot",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Votre jeu refuse de démarrer à cause du *Secure Boot* ?",
+   "sub": "",
+   "say": "Votre jeu refuse de démarrer à cause du Secure Boot ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "tower",
+   "title": "Anti-triche récents",
+   "caption": "Certains exigent *Secure Boot* ou *TPM 2.0*",
+   "say": "Certains anti-triche exigent le Secure Boot ou le TPM 2.0."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Touche Windows, tapez *msinfo32*,",
+    "ligne *État du démarrage sécurisé*."
+   ],
+   "size": 70,
+   "say": "Touche Windows, tapez msinfo32, et regardez l'état du démarrage sécurisé."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Désactivé ? Ça s'active dans le BIOS,",
+    "mais pas n'importe comment. *Je vous aide.*"
+   ],
+   "size": 70,
+   "say": "Désactivé ? Ça s'active dans le BIOS, mais pas n'importe comment. Je vous aide."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "bpm": 108,
+ "music_seed": 212,
+ "voice": "voz/ethernet",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Du *lag* en ligne avec une bonne connexion ?",
+   "sub": "",
+   "say": "Du lag en ligne, avec une bonne connexion ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "cable",
+   "title": "Le Wi-Fi n'est pas fait pour jouer",
+   "caption": "Le câble donne un ping *stable*",
+   "say": "Le câble donne un ping stable."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Un câble Ethernet vers la box,",
+    "ou un adaptateur *CPL* si c'est loin."
+   ],
+   "size": 70,
+   "say": "Un câble Ethernet vers la box, ou un adaptateur CPL si c'est loin."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Testez votre ping",
+    "*avant* et *après*."
+   ],
+   "size": 70,
+   "say": "Testez votre ping avant et après."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

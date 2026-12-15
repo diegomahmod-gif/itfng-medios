@@ -1,0 +1,47 @@
+{
+ "bpm": 105,
+ "music_seed": 305,
+ "voice": "voz/wifi-invites",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "INTERNET",
+   "title": "Vous donnez votre *mot de passe Wi-Fi* à tous vos invités ?",
+   "sub": "",
+   "say": "Vous donnez votre mot de passe Wi-Fi à tous vos invités ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "cable",
+   "title": "Réseau invité",
+   "caption": "Internet *oui*, vos appareils *non*",
+   "say": "Avec un réseau invité, ils ont Internet, mais pas accès à vos appareils."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "La plupart des box l'ont,",
+    "dans les *paramètres Wi-Fi*."
+   ],
+   "size": 70,
+   "say": "La plupart des box l'ont, dans les paramètres Wi-Fi."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Pratique aussi pour la TV",
+    "et les *objets connectés*."
+   ],
+   "size": 70,
+   "say": "C'est pratique aussi pour la télé et les objets connectés."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

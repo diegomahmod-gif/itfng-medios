@@ -1,0 +1,47 @@
+{
+ "bpm": 107,
+ "music_seed": 307,
+ "voice": "voz/qr-code",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "SÉCURITÉ",
+   "title": "Un *QR code* collé sur un parcomètre ?",
+   "sub": "",
+   "say": "Un QR code collé sur un parcomètre ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "QR codes piégés",
+   "caption": "Un autocollant par-dessus le *vrai*",
+   "say": "Des escrocs collent leur QR code par-dessus le vrai."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Avant de payer, regardez",
+    "*l'adresse* qui s'affiche."
+   ],
+   "size": 70,
+   "say": "Avant de payer, regardez l'adresse qui s'affiche."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Dans le doute, payez",
+    "avec *l'app officielle*."
+   ],
+   "size": 70,
+   "say": "Dans le doute, payez avec l'application officielle."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

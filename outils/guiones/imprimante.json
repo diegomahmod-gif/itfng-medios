@@ -1,0 +1,47 @@
+{
+ "bpm": 101,
+ "music_seed": 310,
+ "voice": "voz/imprimante",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "ASTUCE",
+   "title": "Imprimante *hors ligne* ?",
+   "sub": "",
+   "say": "Votre imprimante est hors ligne ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "tower",
+   "title": "Dans l'ordre",
+   "caption": "Éteignez imprimante et box, *rallumez*",
+   "say": "Éteignez l'imprimante et la box, puis rallumez-les."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Vérifiez qu'elle est sur",
+    "le *même Wi-Fi* que le PC."
+   ],
+   "size": 70,
+   "say": "Vérifiez qu'elle est sur le même Wi-Fi que le PC."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Toujours rien ?",
+    "Je regarde *à distance*."
+   ],
+   "size": 70,
+   "say": "Toujours rien ? Je regarde à distance."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

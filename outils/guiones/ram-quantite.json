@@ -1,0 +1,47 @@
+{
+ "bpm": 105,
+ "music_seed": 217,
+ "voice": "voz/ram-quantite",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "16 ou 32 Go de RAM *pour jouer* ?",
+   "sub": "",
+   "say": "Seize ou trente-deux gigas de RAM pour jouer ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "ram",
+   "title": "Aujourd'hui",
+   "caption": "*16 Go* minimum, *32 Go* confortable",
+   "say": "Seize gigas minimum, trente-deux pour être tranquille."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Jeu, Discord et navigateur ouverts,",
+    "16 Go se remplissent *vite*."
+   ],
+   "size": 70,
+   "say": "Avec le jeu, Discord et le navigateur ouverts, seize gigas se remplissent vite."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Regardez dans le gestionnaire des tâches,",
+    "*Performance*, *Mémoire*."
+   ],
+   "size": 70,
+   "say": "Regardez dans le gestionnaire des tâches, Performance, Mémoire."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "bpm": 106,
+ "music_seed": 202,
+ "voice": "voz/temperatures",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Votre PC chauffe *trop* en jeu ?",
+   "sub": "Il perd des FPS sans le dire.",
+   "say": "Votre PC chauffe trop en jeu ? Il perd des FPS sans vous le dire."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "cpu",
+   "title": "Processeur en jeu",
+   "caption": "Trop chaud, il *ralentit* pour se protéger",
+   "say": "Trop chaud, le processeur ralentit pour se protéger.",
+   "temp": 96
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Mesurez avec *HWiNFO*, gratuit,",
+    "pendant dix minutes de jeu."
+   ],
+   "size": 70,
+   "say": "Mesurez les températures avec HWiNFO, gratuit, pendant dix minutes de jeu."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Poussière, pâte thermique sèche,",
+    "ventilateurs mal orientés. *Je règle ça.*"
+   ],
+   "size": 70,
+   "say": "Poussière, pâte thermique sèche, ventilateurs mal orientés. Je règle ça."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

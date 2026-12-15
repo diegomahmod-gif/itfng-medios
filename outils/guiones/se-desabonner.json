@@ -1,0 +1,47 @@
+{
+ "bpm": 101,
+ "music_seed": 301,
+ "voice": "voz/se-desabonner",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "E-MAIL",
+   "title": "Votre boîte déborde de *pubs* ?",
+   "sub": "",
+   "say": "Votre boîte mail déborde de publicités ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Newsletters connues",
+   "caption": "Lien *Se désabonner* en bas du mail",
+   "say": "Pour une newsletter que vous connaissez, cliquez sur se désabonner, en bas du mail."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Un expéditeur *inconnu* ?",
+    "Ne cliquez *rien*, marquez comme spam."
+   ],
+   "size": 70,
+   "say": "Un expéditeur inconnu ? Ne cliquez rien, marquez-le comme spam."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Sinon vous confirmez",
+    "que votre adresse est *active*."
+   ],
+   "size": 70,
+   "say": "Sinon, vous confirmez que votre adresse est active."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

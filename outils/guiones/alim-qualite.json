@@ -1,0 +1,47 @@
+{
+ "bpm": 106,
+ "music_seed": 210,
+ "voice": "voz/alim-qualite",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "L'alimentation, la pièce qu'on *néglige*",
+   "sub": "",
+   "say": "L'alimentation, c'est la pièce qu'on néglige."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "psu",
+   "title": "Le cœur du PC",
+   "caption": "Une mauvaise alim peut *tout emporter*",
+   "say": "Une mauvaise alimentation peut emporter tout le reste."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Une marque reconnue,",
+    "certifiée *80 Plus*, avec de la marge."
+   ],
+   "size": 70,
+   "say": "Prenez une marque reconnue, certifiée 80 Plus, avec de la marge."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Un PC qui s'éteint en jeu ?",
+    "Je *teste* l'alimentation."
+   ],
+   "size": 70,
+   "say": "Un PC qui s'éteint en jeu ? Je teste l'alimentation."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

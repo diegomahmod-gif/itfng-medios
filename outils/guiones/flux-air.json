@@ -1,0 +1,47 @@
+{
+ "bpm": 107,
+ "music_seed": 203,
+ "voice": "voz/flux-air",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Vos ventilateurs tournent peut-être *à l'envers*",
+   "sub": "",
+   "say": "Vos ventilateurs soufflent peut-être dans le mauvais sens."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "fan",
+   "title": "Le bon sens de l'air",
+   "caption": "Devant *aspire*, arrière et haut *soufflent*",
+   "say": "L'avant aspire l'air frais, l'arrière et le haut soufflent l'air chaud."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Le côté avec les *bras* et l'étiquette,",
+    "c'est par là que l'air *sort*."
+   ],
+   "size": 70,
+   "say": "Le côté avec les bras et l'étiquette, c'est par là que l'air sort."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Sinon l'air chaud tourne en rond",
+    "et tout *chauffe*."
+   ],
+   "size": 70,
+   "say": "Sinon, l'air chaud tourne en rond et tout chauffe."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

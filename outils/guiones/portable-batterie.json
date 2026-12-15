@@ -1,0 +1,47 @@
+{
+ "bpm": 107,
+ "music_seed": 219,
+ "voice": "voz/portable-batterie",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "PC portable gamer, vous jouez *sur batterie* ?",
+   "sub": "",
+   "say": "PC portable gamer, vous jouez sur batterie ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gauge",
+   "title": "Sur batterie",
+   "caption": "La carte graphique perd une *grosse partie* de sa puissance",
+   "say": "Sur batterie, la carte graphique perd une grosse partie de sa puissance."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Jouez *branché* sur secteur,",
+    "avec le chargeur d'origine."
+   ],
+   "size": 70,
+   "say": "Jouez branché sur secteur, avec le chargeur d'origine."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Et surélevez l'arrière,",
+    "il respire *mieux*."
+   ],
+   "size": 70,
+   "say": "Et surélevez l'arrière, il respire mieux."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

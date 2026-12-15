@@ -1,0 +1,47 @@
+{
+ "bpm": 100,
+ "music_seed": 309,
+ "voice": "voz/fiche-google",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "ENTREPRISES",
+   "title": "Vos clients vous cherchent *sur Google*",
+   "sub": "",
+   "say": "Vos clients vous cherchent sur Google."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "monitor",
+   "title": "Fiche Google gratuite",
+   "caption": "Horaires, photos, *avis*, itinéraire",
+   "say": "La fiche Google est gratuite. Horaires, photos, avis, itinéraire."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "C'est souvent le *premier* contact,",
+    "avant même votre site."
+   ],
+   "size": 70,
+   "say": "C'est souvent le premier contact, avant même votre site."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Je la crée ou la remets *à jour*",
+    "pour vous."
+   ],
+   "size": 70,
+   "say": "Je la crée ou je la remets à jour pour vous."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

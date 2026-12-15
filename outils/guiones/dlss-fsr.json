@@ -1,0 +1,47 @@
+{
+ "bpm": 111,
+ "music_seed": 207,
+ "voice": "voz/dlss-fsr",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Des *FPS en plus* sans rien acheter",
+   "sub": "",
+   "say": "Des FPS en plus, sans rien acheter."
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gpu",
+   "title": "DLSS, FSR, XeSS",
+   "caption": "Le jeu calcule moins de pixels, l'IA *complète*",
+   "say": "Le jeu calcule moins de pixels, et l'IA complète l'image."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Dans les options graphiques,",
+    "mettez-le en mode *Qualité*."
+   ],
+   "size": 70,
+   "say": "Dans les options graphiques, mettez-le en mode Qualité."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Beaucoup plus *fluide*,",
+    "pour une image presque identique."
+   ],
+   "size": 70,
+   "say": "C'est beaucoup plus fluide, pour une image presque identique."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}

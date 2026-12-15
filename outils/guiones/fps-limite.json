@@ -1,0 +1,47 @@
+{
+ "bpm": 104,
+ "music_seed": 208,
+ "voice": "voz/fps-limite",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "tag": "PC GAMER",
+   "title": "Votre PC tourne *à fond* même dans les menus ?",
+   "sub": "",
+   "say": "Votre PC tourne à fond, même dans les menus ?"
+  },
+  {
+   "type": "part",
+   "dur": 3.4,
+   "part": "gauge",
+   "title": "Limiter les FPS",
+   "caption": "Moins de *chaleur*, moins de *bruit*",
+   "say": "Limiter les FPS, c'est moins de chaleur et moins de bruit."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Limitez à la fréquence",
+    "de votre *écran*, par exemple *144*."
+   ],
+   "size": 70,
+   "say": "Limitez à la fréquence de votre écran, par exemple cent quarante-quatre."
+  },
+  {
+   "type": "text",
+   "dur": 3.2,
+   "lines": [
+    "Dans le jeu ou le pilote,",
+    "option *limite de FPS*."
+   ],
+   "size": 70,
+   "say": "L'option se trouve dans le jeu ou dans le pilote graphique."
+  },
+  {
+   "type": "end",
+   "dur": 3.0
+  }
+ ]
+}
